@@ -1,0 +1,150 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+body, html {
+  background-color: #F5F4F0;
+}
+
+main {
+  box-sizing: border-box;
+
+  margin: 88px auto;
+  max-width: 1000px;
+  width: calc(100% - 160px);
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  padding-bottom: 40px;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+p {
+  font-size: 16px;
+  color: #333333;
+}
+
+#busan {
+  width: 100%;
+  height: 660px;
+
+  border-radius: 28px;
+}
+
+p.subTitle {
+  font-style: italic;
+  font-size: 16px;
+  text-align: center;
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+
+
+.headline {
+  color: #E1624F;
+  font-weight: 700;
+  padding-bottom: 8px;
+  font-size: 16px;
+}
+
+#contentList > #titleList > p.headline {
+  padding-top: 64px;
+  padding-bottom: 2px;
+}
+
+#contentList > #titleList > h2 {
+  padding-bottom: 8px;
+}
+
+#contentList > #titleList > p {
+  padding-bottom: 64px;
+}
+
+li {
+  list-style: none;
+
+}
+
+#list > ol > li > img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 28px;
+}
+
+#list > ol > li > h3 {
+  padding-top: 20px;
+  color: #1B1B1B;
+  font-size: 28px;
+  padding-bottom: 4px;
+
+}
+
+.historia, 
+.casais,
+.familias,
+.orçamento {
+  list-style: disc;
+  margin-left: 24px;
+}
+
+.historia p {
+  color: #0C51A7;
+  font-weight: 700;
+  padding-bottom: 8px;
+  font-size: 16px;
+  padding-bottom: 48px;
+}
+
+.casais p,
+.familias p,
+.orçamento p {
+  font-weight: 700;
+  padding-bottom: 8px;
+  font-size: 16px;
+}
+
+.casais p {
+  color: #591B98
+}
+.familias p {
+  color: #E5245E;
+}
+.orçamento p {
+  color: #E95E10;
+  padding-bottom: 40px;
+}
+
+main > p {
+  padding-top: 40px;
+}
+
+.divisor {
+  width: 100%;
+}
+
+footer {
+  padding-top: 65px;
+  padding-bottom: 48px;
+  text-align: center;
+}
+
+footer > img {
+  vertical-align: middle;
+}
